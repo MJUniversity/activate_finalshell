@@ -5,7 +5,7 @@
  finalshell:
  account:zkyuan
  password:123456
- 机器码：zkyuan@0f73727dde74e13d
+ 机器码：zkyuan@0f73727d62be52b6
  生成激活码
 """
 # from hashlib import md5, sha3_384
